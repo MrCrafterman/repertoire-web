@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "repertorio": {
+    "repertoire": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -16,7 +16,7 @@
             "browser": "src/main.ts",
             "tsConfig": "tsconfig.app.json",
             "assets": [
-              {
+              { 
                 "glob": "**/*",
                 "input": "public"
               }
@@ -44,7 +44,14 @@
             "development": {
               "optimization": false,
               "extractLicenses": false,
-              "sourceMap": true
+              "sourceMap": true,
+              "assets": [
+                {
+                  "glob": "**/*",
+                  "input": "src/assets",
+                  "output": "assets"
+                }
+              ]
             }
           },
           "defaultConfiguration": "production"
@@ -53,10 +60,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "repertorio:build:production"
+              "buildTarget": "repertoire:build:production"
             },
             "development": {
-              "buildTarget": "repertorio:build:development"
+              "buildTarget": "repertoire:build:development"
             }
           },
           "defaultConfiguration": "development"

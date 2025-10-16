@@ -1,10 +1,10 @@
 import { Component, signal } from '@angular/core'
 import { RouterOutlet } from '@angular/router'
-import { ButtonModule } from 'primeng/button'
+import { SearchComponent } from "./components/search.component"
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, ButtonModule],
+  imports: [RouterOutlet, SearchComponent],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

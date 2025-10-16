@@ -1,0 +1,38 @@
+[
+  {
+    "id": "d24a1f82-7978-4346-955b-717c5b8479c8",
+    "name": "Padre Nuestro",
+    "audio": "padre_nuestro.mp3",
+    "tags": [ "letter", "chords", "voice", "piano", "s" ]
+  },
+  {
+    "id": "a399e7a5-3d4e-4e97-9b0a-6f4582d5db72",
+    "name": "Resucitó",
+    "audio": "padre_nuestro.mp3",
+    "tags": [ "letter", "chords", "voice", "piano", "audio", "flute" ]
+  },
+  {
+    "id": "6e44b4fd-3815-4613-9029-bc73bd166758",
+    "name": "Oremos y cantemos",
+    "audio": "padre_nuestro.mp3",
+    "tags": [ "letter", "chords", "piano" ]
+  },
+  {
+    "id": "ef4e1104-ab5f-4d0d-bc5b-cb1afbe63e81",
+    "name": "Vaso nuevo",
+    "audio": "padre_nuestro.mp3",
+    "tags": [ "letter", "chords", "voice", "piano" ]
+  },
+  {
+    "id": "917f3b31-06e1-4b59-9da2-723254352922",
+    "name": "Tan cerca de mi",
+    "audio": "padre_nuestro.mp3",
+    "tags": [ "letter", "chords", "voice", "piano", "audio" ]
+  },
+  {
+    "id": "42f82a44-1b28-4cdb-898a-f9ec37d7fdbd",
+    "name": "Cuando yo sentí",
+    "audio": "padre_nuestro.mp3",
+    "tags": [ "letter", "chords", "voice", "piano" ]
+  }
+]
