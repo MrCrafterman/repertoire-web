@@ -1,6 +1,6 @@
 import { Component, signal } from '@angular/core'
 import { RouterOutlet } from '@angular/router'
-import { SearchComponent } from "./components/search.component"
+import { SearchComponent } from "./components/search/search.component"
 
 @Component({
   selector: 'app-root',
