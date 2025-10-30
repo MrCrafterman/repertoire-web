@@ -11,10 +11,12 @@ import { TagListResponseDTO, TagResponseDTO } from '../../models/tag'
 import { isSuccessResponse } from '../../utils/helper'
 import { CommonModule } from '@angular/common'
 import { TooltipModule } from 'primeng/tooltip'
+import { ButtonModule } from 'primeng/button'
 
 @Component({
   selector: 'app-create-song',
   template: `
+
     <p-card class="w-full">
 
       <form class="flex flex-col gap-4" [formGroup]="songForm">
@@ -74,7 +76,7 @@ import { TooltipModule } from 'primeng/tooltip'
 
     </p-card>
   `,
-  imports: [ CardModule, ChipModule, CommonModule, InputTextModule, MultiSelectModule, TooltipModule, ReactiveFormsModule ]
+  imports: [ ButtonModule, CardModule, ChipModule, CommonModule, InputTextModule, MultiSelectModule, TooltipModule, ReactiveFormsModule ]
 })
 export class CreateSongComponent implements OnInit {
 
@@ -95,7 +97,7 @@ export class CreateSongComponent implements OnInit {
 
   private getTags (): void {
     this.loadingTags = true
-    this.httpClient.get<APIResponse<TagListResponseDTO>>('http://localhost:8080/api/tags')
+    this.httpClient.get<APIResponse<TagListResponseDTO>>('http://localhost:5200/api/tags')
     .pipe(finalize(() => this.loadingTags = false))
     .subscribe({
       next: (resp) => {

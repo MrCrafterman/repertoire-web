@@ -1,0 +1,53 @@
+<p-toolbar>
+    <ng-template #start>
+    <span class="font-bold">Filtro avanzado</span>
+    </ng-template>
+    <ng-template #end>
+    <p-button
+        (click)="state.resetFilters()"
+        (keydown.enter)="state.resetFilters()"
+        (keydown.space)="state.resetFilters()"
+        icon="fi fi-rr-clear-alt"
+        severity="secondary"
+        variant="text"
+        size="small"
+        pTooltip="Reiniciar filtros"
+        tooltipPosition="bottom"
+        rounded
+    />
+    </ng-template>
+</p-toolbar>
+
+<div class="flex flex-col gap-1 pt-4 w-96">
+
+    <app-search-tags />
+
+    <label 
+        for="alltags"
+        class="flex items-center justify-between gap-4 cursor-pointer select-none p-2 rounded hover:bg-surface-100"
+    >
+        <span>Coincidir todos los tags</span>
+
+        <p-toggleswitch
+            inputId="alltags"
+            [ngModel]="state.allTags()"
+            (ngModelChange)="state.setAllTags($event)"
+        />
+    </label>
+
+    @if (state.hasRole()) {
+    <label 
+        for="showdeleted"
+        class="flex items-center justify-between gap-4 cursor-pointer select-none p-2 rounded hover:bg-surface-100"  
+    >
+        <span>Mostrar eliminados</span>
+
+        <p-toggleswitch
+            inputId="showdeleted"
+            [ngModel]="state.showDeleted()"
+            (ngModelChange)="state.setShowDeleted($event)"
+        />
+    </label>
+    }
+
+</div>

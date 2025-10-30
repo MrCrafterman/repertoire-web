@@ -10,3 +10,22 @@
 @theme {
   --font-noto-mono: "Noto Sans Mono", sans-serif; 
 }
+
+.p-button-icon {
+  display: flex;
+}
+
+.p-menu-item-icon {
+  display: flex;
+}
+
+.songs-list {
+  .p-datatable-table-container {
+    overflow: clip !important;
+  }
+
+  .p-datatable-thead {
+    top: 0 !important;
+    z-index: 2 !important;
+  }
+}

@@ -1,0 +1,36 @@
+<p-multiselect
+    [options]="tags()"
+    [loading]="loadingTags"
+    [filter]="false" 
+    id="tags"
+    aria-describedby="tags-help"
+    [ngModel]="state.tags()"
+    (ngModelChange)="state.setTags($event)"
+    placeholder="Selecciona los tags"
+    optionLabel="name"
+    class="w-full"
+    fluid
+>
+    <ng-template let-tag #item>
+    <div class="flex items-center gap-2">
+        <div class="flex items-center gap-2">
+            <i
+                class="flex text-base p-0.5"
+                [attr.aria-label]="tag.description"
+                [ngClass]="'fi ' + tag.icon"
+            >
+            </i>
+            <span>
+            {{ tag.description }}
+            </span>
+        </div>
+    </div>
+    </ng-template>
+    <ng-template let-tags #selecteditems>
+    <div class="flex gap-1 flex-wrap">
+        @for (tag of tags; track tag) {
+        <p-chip [icon]="'pi ' + tag.icon" [label]="tag.description" />
+        }
+    </div>
+    </ng-template>
+</p-multiselect>
