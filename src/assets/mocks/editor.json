@@ -1,0 +1,81 @@
+{
+    "type": "doc",
+    "content": [
+        {
+            "type": "paragraph",
+            "content": [
+                {
+                    "type": "mention",
+                    "attrs": {
+                        "id": "A",
+                        "label": null,
+                        "mentionSuggestionChar": "@"
+                    }
+                },
+                {
+                    "type": "text",
+                    "text": "   "
+                },
+                {
+                    "type": "mention",
+                    "attrs": {
+                        "id": "B",
+                        "label": null,
+                        "mentionSuggestionChar": "@"
+                    }
+                },
+                {
+                    "type": "text",
+                    "text": " "
+                }
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": [
+                {
+                    "type": "text",
+                    "text": "    Entra en mi vida, te abro la puerta"
+                }
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": [
+                {
+                    "type": "text",
+                    "text": "    "
+                },
+                {
+                    "type": "mention",
+                    "attrs": {
+                        "id": "D",
+                        "label": null,
+                        "mentionSuggestionChar": "@"
+                    }
+                },
+                {
+                    "type": "text",
+                    "text": "             "
+                },
+                {
+                    "type": "mention",
+                    "attrs": {
+                        "id": "A7",
+                        "label": null,
+                        "mentionSuggestionChar": "@"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": [
+                {
+                    "type": "text",
+                    "text": "    Sé que en tus brazos ya no habrá noches desiertas"
+                }
+            ]
+        }
+    ]
+}

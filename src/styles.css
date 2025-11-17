@@ -9,6 +9,7 @@
 
 @theme {
   --font-noto-mono: "Noto Sans Mono", sans-serif; 
+  --font-jetbrains-mono: "JetBrains Mono", monospace;
 }
 
 .p-button-icon {
@@ -19,7 +20,20 @@
   display: flex;
 }
 
+.p-popover-content {
+  padding: 0.2rem;
+}
+
+.p-listbox-option	{
+  height: 2rem;
+
+  span {
+    font-family: "JetBrains Mono", monospace;
+  }
+}
+
 .songs-list {
+
   .p-datatable-table-container {
     overflow: clip !important;
   }
@@ -28,22 +42,15 @@
     top: 0 !important;
     z-index: 2 !important;
   }
-}
-
-.tiptap {
-  white-space: pre-wrap;
-  font-variant-ligatures: none;
-  font-feature-settings: "liga" 0;
-  tab-size: 4;
+  
 }
 
 .tiptap p {
-  font-family: "Noto Sans Mono";
+  font-family: "JetBrains Mono", monospace;
+  white-space: pre-wrap !important;
   line-height: 1.75rem;
 }
 
-.tiptap .chord-token {
-  color: #618aff;   /* azul */
-  font-weight: 700; /* negritas */
-  font-family: "Noto Sans Mono";
+.tiptap p span {
+  font-family: "JetBrains Mono", monospace;
 }

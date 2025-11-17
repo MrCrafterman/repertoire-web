@@ -108,6 +108,10 @@
     "schematicCollections": [
       "angular-eslint"
     ],
+<<<<<<< Updated upstream
     "analytics": "9b55c6fc-4e18-4696-b321-f71ee38101eb"
+=======
+    "analytics": "3e53679b-9b47-4544-9037-c17b5db4fcac"
+>>>>>>> Stashed changes
   }
 }

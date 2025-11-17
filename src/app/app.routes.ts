@@ -13,8 +13,8 @@ export const routes: Routes = [
   },
   {
     path: 'create-song',
-    canActivate: [canActivateAuthRole],
-    data: { role: 'songs:write' },
+    // canActivate: [canActivateAuthRole],
+    // data: { role: 'songs:write' },
     loadComponent: () => import('./pages/create-song/create-song.component').then(m => m.CreateSongComponent)
   },
   {
